@@ -1,9 +1,9 @@
 class OsTracker < Formula
   desc "Lightweight daemon to track active OS in real time"
   homepage "https://github.com/mael-app/os-tracker"
-  url "https://github.com/mael-app/os-tracker/releases/download/v0.2.1/os-tracker-macos.tar.gz"
-  sha256 "b285937875411bd27934bde7f9005d813d40726f963862014436ebb828ae33cb"
-  version "0.2.1"
+  url "https://github.com/mael-app/os-tracker/releases/download/v0.3.0/os-tracker-macos.tar.gz"
+  sha256 "e73ac2c4890b1761613b042e5566e397193aaf060429dd759b2c5d2df99d65fb"
+  version "0.3.0"
   license "MIT"
 
   def install
